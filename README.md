@@ -63,28 +63,19 @@ Data cleaning included handling invalid zero values in RestingBP and Cholesterol
 The Random Forest classifier was selected based on achieving the highest ROC-AUC during 5-fold Stratified Cross-Validation among the tuned models.
 
 Key hyperparameters:
-
-| Parameter                   | Value |
-| n_estimators                | 291 |
-| max_depth                   | 5 |
-| min_samples_split           | 3 |
-| min_samples_leaf            | 6 |
-| max_features                | log2 |
+n_estimators : 291 
+max_depth : 5 
+min_samples_split : 3
+min_samples_leaf : 6
+max_features : log 2
 
 ### Test Performance
 
-| Metric                      | Score |
-| Accuracy                    | 86.96% |
-| Precision (Heart Disease)   | 86.11% |
-| Recall (Heart Disease)      | 91.18% |
-| F1-score (Heart Disease)    | 88.57% |
-| ROC-AUC                     | 92.62% |
-
-### Confusion Matrix
-
-| Actual / Predicted      | No Disease       | Heart Disease |
-| No Disease              | 67               | 15 |
-| Heart Disease           | 9                | 93 |
+Accuracy : 86.96% 
+Precision (Heart Disease) : 86.11% 
+Recall (Heart Disease) :  91.18% 
+F1-score (Heart Disease) : 88.57% 
+ROC-AUC : 92.62% 
 
 The model correctly identified 93 out of 102 actual heart disease records in the test set.
 
@@ -106,20 +97,8 @@ A reusable prediction function was developed to accept new input data and return
 
 The function was successfully tested with two fictional sample records.
 
-## 7. Project Structure
-
-heart_disease_pred/
-│
-├── models/
-│   └── heart_disease_random_forest.pkl
-│
-├── heart.csv
-├── heart_disease_pred.ipynb
-├── README.md
-└── requirements.txt
-
 ## 8. Github link
-
+https://github.com/bhaktikandalkar668-cmyk/heart_disease_prediction
 
 ## 9. Future Improvements
 
